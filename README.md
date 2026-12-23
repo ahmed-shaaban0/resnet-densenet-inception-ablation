@@ -1,5 +1,7 @@
 # ResNet vs DenseNet vs Inception at Equal Budget
 
+[![tests](https://github.com/ahmed-shaaban0/resnet-densenet-inception-ablation/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-shaaban0/resnet-densenet-inception-ablation/actions/workflows/tests.yml)
+
 Shortcuts, dense concatenation and 1×1 reductions: which of these ideas actually earns its place?
 
 Three small networks with almost the same number of parameters (0.69 M ± 1.4 %) are trained under one protocol. Then the defining idea of each family is removed to see what breaks.
