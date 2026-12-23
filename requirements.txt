@@ -1,0 +1,7 @@
+torch
+torchvision
+datasets
+scikit-learn
+pandas
+matplotlib
+pytest
